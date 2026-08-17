@@ -36,3 +36,29 @@
     transform: rotate(360deg);
   }
 }
+.footer {
+  position: fixed;
+  /* Keep footer always visible at bottom */
+  bottom: 0;
+  width: 100%;
+  background-color: #000;
+  text-align: center;
+  color: white;
+  padding: 15px 0;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+body {
+  margin-bottom: 70px;
+}
+.container{
+  margin:0;
+  padding:0;
+}
+
+.btn-small {
+  padding: 12px 2px;
+  font-size: 14px;
+  border-radius:px;
+}
